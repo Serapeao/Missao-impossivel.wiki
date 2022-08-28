@@ -1,1 +1,3 @@
-a
+Pedro da Cunha Encarnação. 21 anos. Graduação: Sistemas de Informação - Universidade Presbiteriana Mackenzie
+
+Iniciando a minha carreira buscando uma vaga de estágio na área da tecnologia da informação. Procuro uma oportunidade de me desenvolver junto ao ambiente de trabalho, seja com desafios, mentorias ou cursos. O objetivo é percorrer uma jornada com determinado ganho de habilidades e colocar todo o aprendizado em prática com foco e disciplina. O estágio é o caminho perfeito para o meu desenvolvimento, é muito válido conciliar a faculdade com uma rotina de acertos e erros em uma empresa. Procuro sempre ter disposição e vontade de encarar novos desafios, mas também, disposto à adaptação.
