@@ -1,1 +1,1 @@
-![ Diagrama de atividades](https://user-images.githubusercontent.com/90733892/187280828-2194922c-98f5-40f8-9c60-eb444d7c1378.png)
+![ATIVIDADES](https://user-images.githubusercontent.com/45374002/202929331-071ffd32-b97e-48ea-8c95-25310dbb4ac6.jpeg)
